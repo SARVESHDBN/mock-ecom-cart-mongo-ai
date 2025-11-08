@@ -1,0 +1,21 @@
+{
+  "name": "mock-ecom-frontend",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lighthouse": "lighthouse http://localhost:5173 --chrome-flags='--headless' --output html --output-path ./lh-report.html || true"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.0",
+    "lighthouse": "^12.3.0",
+    "vite": "^5.0.0"
+  }
+}
